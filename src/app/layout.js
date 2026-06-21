@@ -122,7 +122,7 @@ export default function RootLayout({ children }) {
             {/* Bottom Bar */}
             <div className="mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
               <p>&copy; {new Date().getFullYear()} Savita Dental Care. All rights reserved.</p>
-              
+
               <div className="flex items-center space-x-6 mt-4 sm:mt-0">
                 <a
                   href="https://maps.app.goo.gl/GEQBg1e69oX1tWdM8"
@@ -133,7 +133,7 @@ export default function RootLayout({ children }) {
                   <MapPin className="w-3.5 h-3.5" />
                   <span>Google Maps Directions</span>
                 </a>
-                
+
                 <Link
                   href="/admin"
                   className="hover:text-brand-400 flex items-center space-x-1.5 transition-colors"
@@ -145,6 +145,8 @@ export default function RootLayout({ children }) {
             </div>
           </div>
         </footer>
+
+        <Analytics />
       </body>
     </html>
   );
