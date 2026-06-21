@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 import { Phone, MapPin, Clock, ShieldCheck, Mail, Heart } from "lucide-react";
+import { Analytics } from "@vercel/analytics/next"
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
