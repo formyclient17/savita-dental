@@ -40,6 +40,9 @@ export default function RootLayout({ children }) {
           {children}
         </main>
 
+        {/* Vercel Analytics */}
+        <Analytics />
+
         {/* Footer */}
         <footer className="bg-slate-900 text-slate-300 border-t border-slate-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
