@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #edf6f9;
+  --color-brand-100: #dcf2f4;
+  --color-brand-200: #a3dfe5;
+  --color-brand-500: #006d77;
+  --color-brand-600: #005b63;
+  --color-brand-700: #00484e;
+  --color-brand-800: #00363a;
+  --color-brand-900: #002427;
+  --color-brand-950: #001214;
+  
+  --color-secondary-50: #f1faf9;
+  --color-secondary-100: #e2f5f3;
+  --color-secondary-500: #83c5be;
+  --color-secondary-600: #6fb6ae;
+  --color-secondary-700: #5da59d;
+
+  --color-neutral-100: #e5e5e5;
+  --color-neutral-200: #cccccc;
+
+  --color-dark-800: #2b2d42;
+  --color-dark-900: #1d2a30;
+  --color-dark-950: #0d161a;
+  
+  --font-heading: var(--font-playfair), serif;
+  --font-body: var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Glassmorphism Classes */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(204, 251, 241, 0.5);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(204, 251, 241, 0.6);
+}
+
+.glass-card-dark {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 41, 59, 0.8);
+}
+
+/* Custom Scrollbar for Excel Spreadsheet */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Myths Card Hover Effects */
+.myth-card {
+  perspective: 1000px;
+}
+
+.myth-card-inner {
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.myth-card:hover .myth-card-inner {
+  transform: rotateY(180deg);
+}
+
+.myth-card-front, .myth-card-back {
+  backface-visibility: hidden;
+}
+
+.myth-card-back {
+  transform: rotateY(180deg);
+}
+
+/* Modal Entrance Animation (animate-in / fade-in / zoom-in-95) */
+@keyframes animate-in-fade {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.animate-in {
+  animation-fill-mode: both;
+}
+
+.fade-in.zoom-in-95 {
+  animation-name: animate-in-fade;
+}
+
+.duration-300 {
+  animation-duration: 300ms;
+}
